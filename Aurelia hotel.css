@@ -1,7 +1,7 @@
 *{
     box-sizing:border-box;
 }
-body{background-color: blue;}
+body{background-color:rgb(214, 203, 214);}
 header{
     display:flex;
     justify-content:space-between;
@@ -10,7 +10,6 @@ header{
 header a{
 font-family:Arial, Helvetica, sans-serif;
 }
-
 #Home{
     position:relative;
     
