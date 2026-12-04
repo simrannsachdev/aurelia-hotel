@@ -1,25 +1,95 @@
 *{
     box-sizing:border-box;
+ margin:0;
+ padding:0;
 }
-body{background-color:rgb(214, 203, 214);}
-header{
-    display:flex;
-    justify-content:space-between;
+
+:root{
+    --button:rgb(168, 142, 107);
+    --background:rgb(245, 229, 229);
+    --text:white;
+    --heading:black;
+}
+header {
+    display:flex; 
+    justify-content:space-around;
     align-items:center;
+    color:var(--text);
 }
 header a{
-font-family:Arial, Helvetica, sans-serif;
+      padding:10px;
+    text-decoration: none;
+    font-family:Arial, Helvetica, sans-serif;
+    color:var(--text);
+   font-size:17px;
+
 }
+header a:hover{
+    text-decoration:underline;
+    color:var(--button);
+}
+header button{
+    color:var(--text);
+    padding:10px;
+    width:99px;
+    background-color:transparent;
+    font-size:17px;
+  
+   /* background-color:rgba(red, green, blue, alpha); */
+    border:1px solid rgb(189, 135, 65);
+    transition:background-color 1s;
+}
+header button:hover{
+    color:var(--heading);
+   background-color: var(--button);
+}
+
 #Home{
-    position:relative;
-    
+    background:linear-gradient(to right,rgba(26, 25, 25, 0.6),rgba(37, 37, 37, 0.5)),url(picture\ of\ hotel\ 2.jpg);
+    background-size:cover;
+   height:600px;
+   text-align:center;
 } 
-#Home img{
-    width:100%;
-    background-color:rgba(0,0,0, 0.60) ;
-    z-index:0;
+h4{
+    color:var(--button);
+    font-family:Arial, Helvetica, sans-serif;
 }
-#text{
-   position:absolute;
-  top:40px; 
+#ID{
+    font-family:'Times New Roman', Times, serif;
+    font-size:80px;
+    margin-top:10px;
+}
+#Class{
+      font-family:'Times New Roman', Times, serif;
+    font-size:70px;
+    margin-top:15px;
+} 
+#Pr{
+    font-family:Arial, Helvetica, sans-serif;
+    color:var(--text);
+    font-size:18px;
+}
+#room{padding:13px;
+    margin:12px;
+ background-color:var(--button);
+ border:none;
+ transition:transform 1s;
+
+}
+#room:hover{
+    transform:translateY(-10px);
+
+}
+#scroll{
+    padding:13px;
+    background-color:transparent;
+    color:var(--text);
+    transition:transform 1s;
+   border:1px solid var(--text);
+}
+#scroll:hover{
+      transform:translateY(-10px);
+    background-color:var(--text);
+    color:var(--heading);
+
 }
